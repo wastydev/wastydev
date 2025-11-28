@@ -6,7 +6,7 @@
 
 ## 💫 Who Am I?
 Hey! I’m **Erçağ**, but most people on the internet call me **Wasty**.  
-I’m a logistics graduate by day, beginner JavaScript sorcerer by night.  
+I’m a logistics graduate by day, JavaScript sorcerer by night.  
 I build Discord bots, break them, fix them, and break them again.  
 
 ---
