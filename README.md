@@ -1,46 +1,58 @@
-# 🀄 Wasty (a.k.a. Erçağ)
+<div align="center">
 
-> *"Code is chaos. I just learned how to dance with it."*
+# Erçağ (Wasty)
+**Backend & Automation Developer • Node.js & Discord Systems Architect**
 
----
+*Building resilient bots, automated trading tools, and self-hosted web utilities.*
 
-## 💫 Who Am I?
-Hey! I’m **Erçağ**, but most people on the internet call me **Wasty**.  
-I’m a logistics graduate by day, JavaScript sorcerer by night.  
-I build Discord bots, break them, fix them, and break them again.  
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/gbxCsRFR9x)
+[![YouTube](https://img.shields.io/badge/YouTube-Wasty-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/wasty)
+[![GitHub](https://img.shields.io/badge/GitHub-wastydev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wastydev)
 
----
-
-## 🛠 Tech Playground
-- **Languages**: JavaScript • Java
-- **Tools**: Node.js • GitHub • Visual Studio Code
-- **Focus**: Discord.js (v14) • Moderation • Fun & Stat Bots
+</div>
 
 ---
 
-## 📌 Featured Projects
-🚀 **[Discord v14 Infrastructure](https://github.com/wastydev/V14-Discord-Altyapi)** – A clean, modular starting point for any bot.  
-🛡 **[Moderation Bot](#)** – Kick, ban, jail, mute… I run the server like a mafia boss.  
-📊 **[StatBot](https://github.com/wastydev/v14-statbot)** – Tracks your server activity like Big Brother.  
+### 👨‍💻 About Me
+
+Hi, I'm **Erçağ** (known online as **Wasty**). Over the years, my focus has evolved from writing simple Discord scripts to architecting full-scale automation pipelines, economy systems, and self-hosted web tools.
+
+- 🔭 **Currently working on:** Expanding **Nautilus** (an ocean-themed economy & RPG Discord bot) and building automated **Steam/TF2 market arbitrage** utilities.
+- ⚙️ **Infrastructure & Ops:** Managing continuous production deployments on **Ubuntu VPS** environments using **PM2** and **Cloudflare Tunnels**.
+- ⚡ **Philosophy:** Clean modularity, zero-bloat security automation, and reliable uptime.
 
 ---
 
-## 📊 GitHub Stats
+### 🛠️ Tech Stack & Infrastructure
 
-![Wasty's GitHub Stats](https://github-readme-stats.vercel.app/api?username=wastydev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)  
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wastydev&layout=compact&theme=tokyonight&hide_border=true)  
-
-![GitHub Streak](https://streak-stats.demolab.com?user=wastydev&theme=tokyonight&hide_border=true)  
-
----
-
-## 🌍 Connect with Me
-- 🎥 **[YouTube](https://youtube.com/wasty)**: Sharing my coding journey & Discord bot tricks.  
-- 💬 **[Discord](https://discord.gg/gbxCsRFR9x)**: My digital hangout — come join the chaos.  
+| Category | Technologies |
+| :--- | :--- |
+| **Core Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| **Frameworks & APIs** | ![Discord.js](https://img.shields.io/badge/Discord.js_v14-5865F2?style=flat-square&logo=discord&logoColor=white) ![Steam API](https://img.shields.io/badge/Steam_Trade_API-000000?style=flat-square&logo=steam&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white) |
+| **DevOps & Hosting** | ![Ubuntu](https://img.shields.io/badge/Ubuntu_VPS-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnels-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
-## ⚡ Fun Fact
-```js
-console.log("99% of my code works... the other 1% destroys the universe.");
+### 🚀 Featured Projects
+
+- **🌊 Nautilus Bot**  
+  An ocean-themed Discord fishing, diving, and RPG economy ecosystem featuring custom 16-bit retro visual assets, prefix shortcuts, and persistent progression mechanics.
+- **🛡️ Zero-Token Security & Guard Bot**  
+  A high-speed Discord moderation and anti-raid system utilizing interactive button-controlled embeds and automated threat mitigation without external token overhead.
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=wastydev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wastydev&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+  <sub><i>"99% of my code runs smoothly in production... the other 1% teaches me how to read PM2 error logs at 3 AM."</i></sub>
+</div>
