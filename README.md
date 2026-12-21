@@ -3,7 +3,7 @@
 # Erçağ (Wasty)
 **Backend & Automation Developer • Node.js & Discord Systems Architect**
 
-*Building resilient bots, automated trading tools, and self-hosted web utilities.*
+*Building resilient bots and self-hosted web utilities.*
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/gbxCsRFR9x)
 [![YouTube](https://img.shields.io/badge/YouTube-Wasty-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/wasty)
